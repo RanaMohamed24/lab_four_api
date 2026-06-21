@@ -1,0 +1,24 @@
+meta {
+  name: Update Post
+  type: http
+  seq: 4
+}
+
+patch {
+  url: http://localhost:3000/posts/1
+  body: json
+  auth: none
+}
+
+headers {
+  Content-Type: application/json
+}
+
+body:json {
+  {
+    "post": {
+      "title": "updated post"
+    }
+  }
+}
+​

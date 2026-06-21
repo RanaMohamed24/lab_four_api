@@ -1,0 +1,26 @@
+meta {
+  name: Create Post
+  type: http
+  seq: 2
+}
+
+post {
+  url: http://localhost:3000/posts
+  body: json
+  auth: none
+}
+
+headers {
+  Content-Type: application/json
+}
+
+body:json {
+  {
+    "post": {
+      "title": "first post",
+      "content": "hello world",
+      "user_id": 1
+    }
+  }
+}
+​

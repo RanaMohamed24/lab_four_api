@@ -1,0 +1,166 @@
+{
+  "version": "1",
+  "name": "lab_four_api",
+  "items": [
+    {
+      "name": "Posts",
+      "type": "folder",
+      "items": [
+        {
+          "name": "Get All Posts",
+          "type": "http",
+          "seq": 1,
+          "request": {
+            "method": "get",
+            "url": "http://localhost:3000/posts",
+            "headers": [],
+            "auth": { "mode": "none" },
+            "body": { "mode": "none" }
+          }
+        },
+        {
+          "name": "Create Post",
+          "type": "http",
+          "seq": 2,
+          "request": {
+            "method": "post",
+            "url": "http://localhost:3000/posts",
+            "headers": [
+              { "name": "Content-Type", "value": "application/json", "enabled": true }
+            ],
+            "auth": { "mode": "none" },
+            "body": {
+              "mode": "json",
+              "json": "{\n  \"post\": {\n    \"title\": \"first post\",\n    \"content\": \"hello world\",\n    \"user_id\": 1\n  }\n}"
+            }
+          }
+        },
+        {
+          "name": "Get Post",
+          "type": "http",
+          "seq": 3,
+          "request": {
+            "method": "get",
+            "url": "http://localhost:3000/posts/1",
+            "headers": [],
+            "auth": { "mode": "none" },
+            "body": { "mode": "none" }
+          }
+        },
+        {
+          "name": "Update Post",
+          "type": "http",
+          "seq": 4,
+          "request": {
+            "method": "patch",
+            "url": "http://localhost:3000/posts/1",
+            "headers": [
+              { "name": "Content-Type", "value": "application/json", "enabled": true }
+            ],
+            "auth": { "mode": "none" },
+            "body": {
+              "mode": "json",
+              "json": "{\n  \"post\": {\n    \"title\": \"updated post\"\n  }\n}"
+            }
+          }
+        },
+        {
+          "name": "Delete Post",
+          "type": "http",
+          "seq": 5,
+          "request": {
+            "method": "delete",
+            "url": "http://localhost:3000/posts/1",
+            "headers": [],
+            "auth": { "mode": "none" },
+            "body": { "mode": "none" }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Users",
+      "type": "folder",
+      "items": [
+        {
+          "name": "Get All Users",
+          "type": "http",
+          "seq": 1,
+          "request": {
+            "method": "get",
+            "url": "http://localhost:3000/users",
+            "headers": [],
+            "auth": { "mode": "none" },
+            "body": { "mode": "none" }
+          }
+        },
+        {
+          "name": "Create User",
+          "type": "http",
+          "seq": 2,
+          "request": {
+            "method": "post",
+            "url": "http://localhost:3000/users",
+            "headers": [
+              { "name": "Content-Type", "value": "application/json", "enabled": true }
+            ],
+            "auth": { "mode": "none" },
+            "body": {
+              "mode": "json",
+              "json": "{\n  \"user\": {\n    \"name\": \"rana\",\n    \"email\": \"rana@test.com\"\n  }\n}"
+            }
+          }
+        },
+        {
+          "name": "Get User",
+          "type": "http",
+          "seq": 3,
+          "request": {
+            "method": "get",
+            "url": "http://localhost:3000/users/1",
+            "headers": [],
+            "auth": { "mode": "none" },
+            "body": { "mode": "none" }
+          }
+        },
+        {
+          "name": "Update User",
+          "type": "http",
+          "seq": 4,
+          "request": {
+            "method": "patch",
+            "url": "http://localhost:3000/users/1",
+            "headers": [
+              { "name": "Content-Type", "value": "application/json", "enabled": true }
+            ],
+            "auth": { "mode": "none" },
+            "body": {
+              "mode": "json",
+              "json": "{\n  \"user\": {\n    \"name\": \"rana updated\"\n  }\n}"
+            }
+          }
+        },
+        {
+          "name": "Delete User",
+          "type": "http",
+          "seq": 5,
+          "request": {
+            "method": "delete",
+            "url": "http://localhost:3000/users/1",
+            "headers": [],
+            "auth": { "mode": "none" },
+            "body": { "mode": "none" }
+          }
+        }
+      ]
+    }
+  ],
+  "environments": [],
+  "brunoConfig": {
+    "version": "1",
+    "name": "lab_four_api",
+    "type": "collection"
+  },
+  "exportedAt": "2026-06-21T14:09:32.371Z",
+  "exportedUsing": "Bruno VS Code Extension"
+}
